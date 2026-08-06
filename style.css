@@ -1,3 +1,21 @@
+@font-face {
+  font-family: "PP Playground";
+  src: url("fonts/PPPlayground-Thin.otf") format("opentype");
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: "PP Playground";
+  src: url("fonts/PPPlayground-Light.otf") format("opentype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "PP Playground";
+  src: url("fonts/PPPlayground-Medium.otf") format("opentype");
+  font-weight: 500;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -20,6 +38,7 @@ header {
 
 .site-name {
   font-family: "PP Playground", sans-serif;
+  font-weight: 500;
   font-size: 1.5rem;
   text-decoration: none;
   color: inherit;
@@ -54,7 +73,7 @@ main.grid {
 
 .entry h2 {
   font-family: "PP Playground", sans-serif;
-  font-weight: normal;
+  font-weight: 500;
   font-size: 1.2rem;
   margin-bottom: 10px;
 }
