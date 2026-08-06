@@ -16,6 +16,45 @@
   font-weight: 500;
 }
 
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-Ultralight.otf") format("opentype");
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-UltralightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-Regular.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-Ultrabold.otf") format("opentype");
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "PP Editorial New";
+  src: url("fonts/PPEditorialNew-UltraboldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -23,7 +62,7 @@
 }
 
 body {
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-family: "PP Editorial New", serif;
   color: #111;
   background: #fdfdfa;
   line-height: 1.5;
