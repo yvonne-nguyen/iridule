@@ -63,7 +63,7 @@
 
 body {
   font-family: "PP Editorial New", serif;
-  color: #111;
+  color: #85807D;
   background: #fdfdfa;
   line-height: 1.5;
 }
@@ -77,15 +77,15 @@ header {
 
 .site-name {
   font-family: "PP Playground", sans-serif;
-  font-weight: 500;
-  font-size: 1.5rem;
+  font-weight: 400;
+  font-size: 3.75rem;
   text-decoration: none;
-  color: inherit;
+  color: #B55A58;
 }
 
 nav a {
   text-decoration: none;
-  color: inherit;
+  color: #5D5855;
   margin-left: 32px;
 }
 
@@ -101,28 +101,30 @@ main.grid {
 }
 
 .about {
-  font-size: 0.95rem;
+  font-size: 1.25rem;
+  font-weight: 100;
+  color: #85807D;
 }
 
 .thumb {
-  background: #ddd;
+  background: #FFFBF8;
   aspect-ratio: 4 / 3;
-  width: 100%;
-  object-fit: cover;
-  border-radius: 16px;
   margin-bottom: 14px;
 }
 
 .entry h2 {
-  font-family: "PP Playground", sans-serif;
-  font-weight: 500;
-  font-size: 1.2rem;
-  margin-bottom: 10px;
+  font-family: "PP Editorial New", serif;
+  font-weight: 100;
+  font-size: 1.65rem;
+  margin-bottom: 0.25rem;
+  color: #5D5855;
 }
 
 .entry p {
-  font-size: 0.9rem;
+  font-size: 1.25rem;
+  font-weight: 100;
   margin-bottom: 12px;
+  color: #85807D;
 }
 
 .tags span {
