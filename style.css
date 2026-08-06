@@ -107,6 +107,9 @@ main.grid {
 .thumb {
   background: #ddd;
   aspect-ratio: 4 / 3;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 16px;
   margin-bottom: 14px;
 }
 
