@@ -106,10 +106,47 @@ main.grid {
   color: #85807D;
 }
 
+.entry {
+  position: relative;
+}
+
 .thumb {
-  background: #FFFBF8;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 3;
+  width: 100%;
+  object-fit: cover;
   margin-bottom: 14px;
+  border-radius: 9px;
+}
+
+.flower {
+  --g: /30.26% 30.26% radial-gradient(#000 calc(71% - 1px), #0000 71%) no-repeat;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 45%;
+  aspect-ratio: 1;
+  background: red;
+  -webkit-mask: 99.275% 58.486% var(--g), 74.088% 93.815% var(--g), 30.762% 96.151% var(--g), 1.923% 63.734% var(--g), 9.287% 20.975% var(--g), 47.309% 0.072% var(--g), 87.357% 16.766% var(--g), radial-gradient(100% 100%, #000 31.417%, #0000 calc(31.417% + 1px));
+  mask: 99.275% 58.486% var(--g), 74.088% 93.815% var(--g), 30.762% 96.151% var(--g), 1.923% 63.734% var(--g), 9.287% 20.975% var(--g), 47.309% 0.072% var(--g), 87.357% 16.766% var(--g), radial-gradient(100% 100%, #000 31.417%, #0000 calc(31.417% + 1px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 12%;
+  color: #fff;
+  font-size: 0.75rem;
+  opacity: 0;
+  pointer-events: none;
+  translate: -18% -82%;
+  scale: 0.85;
+  transform: translate(0px, 0px);
+  z-index: 5;
+  transition: opacity 0.35s ease, scale 0.35s ease;
+}
+
+.entry:hover .flower {
+  opacity: 1;
+  scale: 1;
 }
 
 .entry h2 {
@@ -154,5 +191,9 @@ footer {
 
   footer {
     padding: 24px;
+  }
+
+  .flower {
+    display: none;
   }
 }
