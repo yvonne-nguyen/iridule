@@ -1,0 +1,107 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  /* fade the loop out near the left and top edges */
+  -webkit-mask-image: linear-gradient(
+    to top left,
+    transparent 0%,
+    #000 12%,
+    #000 88%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to top left,
+    transparent 0%,
+    #000 12%,
+    #000 88%,
+    transparent 100%
+  );
+}
+
+.frame {
+  position: relative;
+  /* shifts the whole card stack left so it clears the info-panel text
+     sitting in the top-right corner */
+  transform: translateX(-300px);
+}
+
+.track {
+  position: relative;
+  will-change: transform;
+}
+
+.card-slot {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.card {
+  position: relative;
+  border-radius: 8px;
+  background: var(--card-bg, #ece7e0);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow: 0 18px 34px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.info-panel {
+  position: absolute;
+  top: 80px;
+  right: 60px;
+  max-width: 340px;
+  text-align: left;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.35s ease;
+}
+
+.info-panel.is-visible {
+  opacity: 1;
+}
+
+.info-title {
+  font-family: var(--font-subheading);
+  font-weight: 400;
+  font-size: 1.65rem;
+  line-height: 1.25;
+  color: var(--color-text-strong);
+  margin-bottom: 0.25rem;
+}
+
+.info-artist {
+  font-family: var(--font-body);
+  font-weight: 100;
+  font-size: 1.1rem;
+  color: var(--color-text);
+}

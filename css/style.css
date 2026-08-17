@@ -1,60 +1,3 @@
-@font-face {
-  font-family: "PP Playground";
-  src: url("fonts/PPPlayground-Thin.otf") format("opentype");
-  font-weight: 100;
-}
-
-@font-face {
-  font-family: "PP Playground";
-  src: url("fonts/PPPlayground-Light.otf") format("opentype");
-  font-weight: 300;
-}
-
-@font-face {
-  font-family: "PP Playground";
-  src: url("fonts/PPPlayground-Medium.otf") format("opentype");
-  font-weight: 500;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-Ultralight.otf") format("opentype");
-  font-weight: 200;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-UltralightItalic.otf") format("opentype");
-  font-weight: 200;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-Regular.otf") format("opentype");
-  font-weight: 400;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-Italic.otf") format("opentype");
-  font-weight: 400;
-  font-style: italic;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-Ultrabold.otf") format("opentype");
-  font-weight: 800;
-}
-
-@font-face {
-  font-family: "PP Editorial New";
-  src: url("fonts/PPEditorialNew-UltraboldItalic.otf") format("opentype");
-  font-weight: 800;
-  font-style: italic;
-}
-
 * {
   margin: 0;
   padding: 0;
@@ -62,9 +5,9 @@
 }
 
 body {
-  font-family: "PP Editorial New", serif;
-  color: #85807D;
-  background: #fdfdfa;
+  font-family: var(--font-subheading);
+  color: var(--color-text);
+  background: var(--color-bg);
   line-height: 1.5;
 }
 
@@ -76,16 +19,16 @@ header {
 }
 
 .site-name {
-  font-family: "PP Playground", sans-serif;
+  font-family: var(--font-heading);
   font-weight: 400;
   font-size: 3.75rem;
   text-decoration: none;
-  color: #B55A58;
+  color: var(--color-accent);
 }
 
 nav a {
   text-decoration: none;
-  color: #5D5855;
+  color: var(--color-text-strong);
   margin-left: 32px;
 }
 
@@ -103,7 +46,7 @@ main.grid {
 .about {
   font-size: 1.25rem;
   font-weight: 100;
-  color: #85807D;
+  color: var(--color-text);
 }
 
 .entry {
@@ -150,32 +93,32 @@ main.grid {
 }
 
 .entry h2 {
-  font-family: "PP Editorial New", serif;
+  font-family: var(--font-subheading);
   font-weight: 100;
   font-size: 1.65rem;
   margin-bottom: 0.25rem;
-  color: #5D5855;
+  color: var(--color-text-strong);
 }
 
 .entry p {
   font-size: 1.25rem;
   font-weight: 100;
   margin-bottom: 12px;
-  color: #85807D;
+  color: var(--color-text);
 }
 
 .tags span {
   font-size: 0.7rem;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #777;
+  color: var(--color-text-muted);
   margin-right: 12px;
 }
 
 footer {
   padding: 40px 60px;
   font-size: 0.8rem;
-  color: #777;
+  color: var(--color-text-muted);
 }
 
 @media (max-width: 700px) {

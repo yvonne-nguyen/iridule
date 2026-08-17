@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>music — iridule.love</title>
+<link rel="stylesheet" href="../css/variables.css">
+<link rel="stylesheet" href="../css/music.css">
+</head>
+<body>
+
+<div class="stage">
+  <div class="frame">
+    <!--
+      This is the master set of cards — one per track. music.js clones
+      this set to build the looping stack, so just add/remove/reorder
+      <div class="card-slot"> entries here and everything else adapts.
+      Drop each track's cover into its <img src="..."> when ready.
+    -->
+    <div class="track" id="track">
+      <div class="card-slot">
+        <div class="card" data-title="Two Star &amp; the Dream Police" data-artist="Mk.gee">
+          <img class="card-img" src="../images/music/twostarandthedreampolice.jpg" alt="Two Star &amp; the Dream Police album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Did You Know That There's a Tunnel Under Ocean Blvd" data-artist="Lana Del Rey">
+          <img class="card-img" src="../images/music/didyouknowthattheresatunnelunderoceanblvd.png" alt="Did you know there's a tunnel under Ocean Blvd album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Carrie &amp; Lowell" data-artist="Sufjan Stevens">
+          <img class="card-img" src="../images/music/carrieandlowell.png" alt="Carrie & Lowell album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Nicole" data-artist="Niki">
+          <img class="card-img" src="../images/music/nicole.png" alt="Nicole album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Punisher" data-artist="Phoebe Bridgers">
+          <img class="card-img" src="../images/music/punisher.png" alt="Punisher album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Big Crown Vaults Vol. 2" data-artist="The Shacks">
+          <img class="card-img" src="../images/music/bigcrownvaultsvol2.png" alt="Big Crown Vaults Vol. 2 album cover">
+        </div>
+      </div>
+      <div class="card-slot">
+        <div class="card" data-title="Gabriel" data-artist="keshi">
+          <img class="card-img" src="../images/music/gabriel.png" alt="Gabriel album cover">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- filled in on hover from each card's data-title / data-artist —
+     kept outside .stage so its own fade mask doesn't clip this -->
+<div class="info-panel" id="info-panel">
+  <h2 class="info-title"></h2>
+  <p class="info-artist"></p>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="../js/music.js"></script>
+</body>
+</html>
