@@ -28,19 +28,22 @@ header {
 
 nav a {
   text-decoration: none;
-  color: var(--color-text-strong);
+  color: var(--color-text-muted); /* soft grey-navy, 4.9:1 */
+  transition: color 0.2s ease;
   margin-left: 32px;
 }
 
+/* hover: turns the site pink */
 nav a:hover {
-  text-decoration: underline;
+  color: var(--color-accent);
 }
 
 main.grid {
+  --entry-max: 340px; /* widest a home-page card (and its cover) can get */
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 48px;
-  padding: 0 60px 80px;
+  gap: 3rem;               /* 48px */
+  padding: 0 3.75rem 5rem; /* 60px sides, 80px bottom */
 }
 
 .about {
@@ -51,14 +54,27 @@ main.grid {
 
 .entry {
   position: relative;
+  max-width: var(--entry-max); /* so cards don't balloon on wide screens */
+  display: block;
+  color: inherit;
+  text-decoration: none;
 }
 
 .thumb {
+  display: block; /* no hidden text-line gap under the image */
   aspect-ratio: 3 / 3;
   width: 100%;
   object-fit: cover;
-  margin-bottom: 14px;
-  border-radius: 9px;
+  margin-bottom: 1rem;   /* 16px */
+  border-radius: 0.5rem; /* 8px */
+}
+
+/* shows the whole image at its own shape instead of cropping it to a
+   square (for covers like a polaroid, where the frame is part of the
+   picture) */
+.thumb--whole {
+  aspect-ratio: auto;
+  height: auto;
 }
 
 .flower {
@@ -68,7 +84,7 @@ main.grid {
   left: 50%;
   width: 45%;
   aspect-ratio: 1;
-  background: red;
+  background: #ED96B3;
   -webkit-mask: 99.275% 58.486% var(--g), 74.088% 93.815% var(--g), 30.762% 96.151% var(--g), 1.923% 63.734% var(--g), 9.287% 20.975% var(--g), 47.309% 0.072% var(--g), 87.357% 16.766% var(--g), radial-gradient(100% 100%, #000 31.417%, #0000 calc(31.417% + 1px));
   mask: 99.275% 58.486% var(--g), 74.088% 93.815% var(--g), 30.762% 96.151% var(--g), 1.923% 63.734% var(--g), 9.287% 20.975% var(--g), 47.309% 0.072% var(--g), 87.357% 16.766% var(--g), radial-gradient(100% 100%, #000 31.417%, #0000 calc(31.417% + 1px));
   display: flex;
@@ -92,38 +108,50 @@ main.grid {
   scale: 1;
 }
 
+/* home card type: an elegant thin title, a quiet smaller subtitle and a
+   tiny spaced-out date. All spacing (and line heights) sit on a 4px grid,
+   written in rem: 0.25rem = 4px */
 .entry h2 {
   font-family: var(--font-subheading);
   font-weight: 100;
-  font-size: 1.65rem;
-  margin-bottom: 0.25rem;
+  font-size: 1.75rem;
+  line-height: 2rem;        /* 32px */
+  letter-spacing: -0.01em;
+  margin-bottom: 0.25rem;   /* 4px */
   color: var(--color-text-strong);
 }
 
 .entry p {
-  font-size: 1.25rem;
-  font-weight: 100;
-  margin-bottom: 12px;
-  color: var(--color-text);
+  font-family: var(--font-subheading);
+  font-size: 1.05rem;
+  font-weight: 200;
+  line-height: 1.5rem;      /* 24px */
+  margin-bottom: 0.75rem;   /* 12px */
+  color: var(--color-text-muted); /* 4.9:1 */
+}
+
+.tags {
+  display: flex; /* keeps the date line exactly 16px tall */
+  line-height: 1rem; /* 16px */
 }
 
 .tags span {
-  font-size: 0.7rem;
+  font-family: var(--font-body);
+  font-size: 0.65rem;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
+  line-height: 1rem;        /* 16px */
   color: var(--color-text-muted);
-  margin-right: 12px;
-}
-
-footer {
-  padding: 40px 60px;
-  font-size: 0.8rem;
-  color: var(--color-text-muted);
+  margin-right: 0.75rem;    /* 12px */
 }
 
 @media (max-width: 700px) {
   header {
     padding: 24px;
+  }
+
+  .site-name {
+    font-size: 2.5rem;
   }
 
   main.grid {
@@ -132,9 +160,6 @@ footer {
     padding: 0 24px 60px;
   }
 
-  footer {
-    padding: 24px;
-  }
 
   .flower {
     display: none;

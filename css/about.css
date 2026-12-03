@@ -1,0 +1,56 @@
+/* about page: one column of writing, centred on the page */
+
+.about-page {
+  /* fills the space below the header so the block sits in the middle
+     of the screen */
+  min-height: calc(100vh - 170px); /* minus the header */
+  display: grid;
+  place-items: center;
+  padding: 4rem 60px 9rem; /* room to breathe above and below the text */
+}
+
+.about-columns {
+  width: min(100%, 520px); /* one comfortable reading column */
+}
+
+.about-writing p {
+  font-family: var(--font-subheading);
+  font-weight: 100;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: var(--color-text);
+}
+
+.about-writing p + p {
+  margin-top: 1.25em;
+}
+
+/* the Pale Fire passage: plain lines, just a little lighter */
+.about-poem {
+  margin: 3rem 0 0;
+}
+
+.about-writing .about-poem p {
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: var(--color-text-muted); /* lighter grey-navy, still 4.9:1 */
+}
+
+.about-poem figcaption {
+  margin-top: 1.5rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.about-poem cite {
+  font-style: normal;
+}
+
+/* phones */
+@media (max-width: 700px) {
+  .about-page {
+    min-height: 0;
+    padding: 2rem 24px 5rem;
+  }
+}

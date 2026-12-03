@@ -1,4 +1,32 @@
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap");
+@font-face {
+  font-family: "PP Neue Montreal Mono";
+  src: url("../fonts/PPNeueMontrealMono-Thin.otf") format("opentype");
+  font-weight: 100;
+}
+
+@font-face {
+  font-family: "PP Neue Montreal Mono";
+  src: url("../fonts/PPNeueMontrealMono-Book.otf") format("opentype");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "PP Neue Montreal Mono";
+  src: url("../fonts/PPNeueMontrealMono-Medium.otf") format("opentype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "PP Neue Montreal Mono";
+  src: url("../fonts/PPNeueMontrealMono-Bold.otf") format("opentype");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "ABC Honeymoon";
+  src: url("../fonts/ABCHoneymoonTrial-Regular.otf") format("opentype");
+  font-weight: 400;
+}
 
 @font-face {
   font-family: "PP Playground";
@@ -16,18 +44,6 @@
   font-family: "PP Playground";
   src: url("../fonts/PPPlayground-Medium.otf") format("opentype");
   font-weight: 500;
-}
-
-@font-face {
-  font-family: "PP Cirka";
-  src: url("../fonts/PPCirka-Light.otf") format("opentype");
-  font-weight: 300;
-}
-
-@font-face {
-  font-family: "PP Cirka";
-  src: url("../fonts/PPCirka-Bold.otf") format("opentype");
-  font-weight: 700;
 }
 
 @font-face {
@@ -72,13 +88,14 @@
 :root {
   /* color */
   --color-bg: #fdfdfa;
-  --color-text: #85807d;
-  --color-text-strong: #5d5855;
-  --color-text-muted: #777777;
-  --color-accent: #b55a58;
+  --color-text: #353A5A;
+  --color-text-strong: #1f2340;
+  --color-text-muted: #686e8c;
+  --color-accent: #E989A7;
+  --color-accent-text: #E989A7;
 
   /* type */
-  --font-heading: "PP Cirka", sans-serif;
+  --font-heading: "ABC Honeymoon", serif;
   --font-subheading: "PP Editorial New", serif;
-  --font-body: "Roboto Mono", monospace;
+  --font-body: "PP Neue Montreal Mono", monospace;
 }
