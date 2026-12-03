@@ -310,7 +310,7 @@ body:has(.viewer[open]) {
   font-size: 10vh;
   line-height: normal;
   text-align: center; /* centred along the full height */
-  color: var(--lace-text);
+  color: var(--color-accent); /* the site pink */
   /* a soft light halo keeps it readable over whatever is blurred behind */
   text-shadow: 0 0 14px rgba(253, 253, 250, 0.9);
 }
